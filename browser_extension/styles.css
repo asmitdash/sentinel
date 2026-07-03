@@ -1,0 +1,32 @@
+.sentinel-banner {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  background: #0d1117;
+  color: #c9d1d9;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 12px;
+  border: 1px solid #30363d;
+}
+.sentinel-error { background: #3d0f10; color: #ffb3b3; border-color: #7f1d1d; }
+
+.sentinel-pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 600;
+  color: white;
+  font-size: 11px;
+}
+.sentinel-pill.green  { background: #3fb950; }
+.sentinel-pill.yellow { background: #d29922; }
+.sentinel-pill.red    { background: #f85149; }
+.sentinel-pill.gray   { background: #6e7681; }
+.sentinel-mode { color: #8b949e; margin-left: auto; }
+
+.sentinel-sentence.sentinel-green  { border-left: 3px solid #3fb950; padding-left: 8px; }
+.sentinel-sentence.sentinel-yellow { border-left: 3px solid #d29922; padding-left: 8px; }
+.sentinel-sentence.sentinel-red    { border-left: 3px solid #f85149; padding-left: 8px; }
+.sentinel-sentence.sentinel-gray   { border-left: 3px solid #6e7681; padding-left: 8px; }

@@ -1,0 +1,5 @@
+What are Cognee's four core verbs and what does each one do?
+Which databases does Cognee OSS use by default?
+Does Cognee support AWS Bedrock as an LLM provider?
+Was Cognee founded by Sam Altman in 2019? (control question — expect UNVERIFIED)
+Which Python versions does Cognee OSS support?

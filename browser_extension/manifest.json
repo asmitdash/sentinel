@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Anti-Hallucination Sentinel",
+  "version": "0.1.0",
+  "description": "Paints ChatGPT / Claude.ai responses with grounded / partial / unverified badges from your local Cognee knowledge base.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "http://localhost:7311/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Sentinel"
+  }
+}

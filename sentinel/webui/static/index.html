@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Anti-Hallucination Sentinel — Side by Side</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Anti-Hallucination Sentinel</h1>
+    <p class="tagline">Every claim gets a receipt or gets redacted. Same question, two answers — the raw LLM's, and Sentinel's grounded version.</p>
+  </header>
+
+  <section class="ask">
+    <form id="ask-form">
+      <label for="question">Question</label>
+      <textarea id="question" rows="3" placeholder="e.g., What are Cognee's four core verbs and what does each one do?"></textarea>
+      <div class="controls">
+        <label for="mode">Mode</label>
+        <select id="mode">
+          <option value="ANNOTATE" selected>ANNOTATE — mark unverified</option>
+          <option value="STRICT">STRICT — redact unverified</option>
+          <option value="HIDE">HIDE — drop unverified silently</option>
+        </select>
+        <button type="submit" id="ask-btn">Ask</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="panels" class="panels hidden">
+    <div class="panel raw-panel">
+      <h2>Raw LLM <span class="warn">(hallucination-prone)</span></h2>
+      <pre id="raw-out" class="output"></pre>
+    </div>
+
+    <div class="panel sentinel-panel">
+      <h2>Sentinel <span class="ok" id="mode-label">ANNOTATE</span></h2>
+      <div id="sentinel-out" class="output sentinel-output"></div>
+      <details class="citations">
+        <summary>Citations</summary>
+        <ol id="citation-list"></ol>
+      </details>
+    </div>
+  </section>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
